@@ -1,0 +1,36 @@
+name: Deploy VitePress to learn.antarikchya.org.np/hec_ras
+
+on:
+  push:
+    branches: [ main ]
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v3
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v3
+        with:
+          node-version: '18'
+          cache: 'yarn'
+
+      - name: Install dependencies
+        run: yarn install
+
+      - name: Build VitePress site
+        run: yarn docs:build
+
+      - name: Deploy via SFTP
+        uses: appleboy/scp-action@v1
+        with:
+          host: ${{ secrets.SFTP_HOST }}         # e.g. learn.antarikchya.org.np
+          username: ${{ secrets.SFTP_USERNAME }} # cPanel or FTP username
+          password: ${{ secrets.SFTP_PASSWORD }} # cPanel or FTP password
+          port: 22
+          source: "docs/.vitepress/dist/**"
+          target: "/home/antarikc/learn.antarikchya.org.np/hec_ras/"
+          strip_components: 3

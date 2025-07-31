@@ -1,0 +1,44 @@
+.video iframe,
+.slides iframe  
+{
+  width: 100%;
+  height: 430px;
+  border-radius: 5px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease-in-out;
+}
+
+.video {
+  margin-bottom: 2rem;
+}
+
+.slides {
+  margin-bottom: 2rem;
+}
+
+
+/* Responsive layout */
+@media screen and (max-width: 768px) {
+  .video iframe,
+  .slides iframe {
+    width: 100%;
+    height: 355px;
+  }
+}
+
+/* Responsive layout */
+@media screen and (max-width: 600px) {
+  .video iframe,
+  .slides iframe {
+    width: 100%;
+    height: 297px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .video iframe,
+  .slides iframe {
+    width: 100%;
+    height: 253px;
+  }
+}
