@@ -4,7 +4,7 @@ import mathjax3 from 'markdown-it-mathjax3'
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
   title: "HEC-RAS",
-  base: '/hes_ras/',
+  base: '/hec_ras/',
   lang: 'en-US',
   description: "HEC-RAS",
 
