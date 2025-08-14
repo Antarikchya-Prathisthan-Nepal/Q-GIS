@@ -1,4 +1,4 @@
-name: Deploy VitePress to learn.antarikchya.org.np/hec_ras
+name: Deploy VitePress to learn.antarikchya.org.np/qgis
 
 on:
   push:
@@ -32,5 +32,5 @@ jobs:
           password: ${{ secrets.SFTP_PASSWORD }} # cPanel or FTP password
           port: 22
           source: "docs/.vitepress/dist/**"
-          target: "/home/antarikc/learn.antarikchya.org.np/hec_ras/"
+          target: "/home/antarikc/learn.antarikchya.org.np/qgis/"
           strip_components: 3

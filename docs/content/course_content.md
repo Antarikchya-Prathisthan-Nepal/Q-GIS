@@ -1,16 +1,35 @@
-# HEC-RAS Workshop Outline
+# Q GIS Workshop Outline
 
-## [Day 1: Getting Started with HEC-RAS - The Interface & Basic Concepts](1_introduction)
+## [Day 1: Introduction to Q GIS](1_introduction)
+* Introduction to QGIS
+* Installation of QGIS
+* Overview of QGIS Interface
+* Exploring Plugins
+    * Quick Map Services
+    * QGIS2Web
+    * Other Essential Plugins
 
+## [Day 2: Data Management and Visualization](2_data_visualization)
+* Loading Data
+    * Vector Data
+    * Raster Data
+    * CSV Files
+* Joining Tables
+* Symbology and Styling
+* Adding a Base Map
 
-## [Day 2: Describing the River - Cross-Sections](2_data_visualization)
+## [Day 3: Editing and Geoprocessing](3_editing_&_geoprocessing)
+* Digitization and Editing
+* Geoprocessing Tools
+* Zonal Statistics
 
+## [Day 4: Advanced Data Analysis](4_advance_analysis)
+* Downloading OpenStreetMap (OSM) Data
+* Raster Calculator
+    * Calculating NDVI
+    * Calculating NDWI
 
-
-## [Day 3: Steady Flow Data & Running Your First Simulation](3_scatterplots_&_regression)
-
-
-## [Day 4: Introduction to Unsteady Flow - Concepts & Data Requirements](4_unsteady_flow)
-
-
-## [Day 5: Running & Interpreting Basic Unsteady Flow Simulations](5_multiple_linear_regression)
+## [Day 5: Publishing App and Print Layout](5_publish_app_&_print_layout)
+* QGIS to Web (Using QGIS2Web)
+* Creating a Print Layout
+* Overview of PyQGIS and Google Earth Engine (GEE)

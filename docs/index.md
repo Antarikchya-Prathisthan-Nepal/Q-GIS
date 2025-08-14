@@ -3,10 +3,10 @@
 layout: home
 
 hero:
-  name: "HEC-RAS"
-  text: "HEC-RAS"
+  name: "Q GIS"
+  text: "Q GIS"
   tagline: My great project tagline
-  image: /images/r.png
+  image: /images/qgis.png
   actions:
     - theme: brand
       text: Start Learning

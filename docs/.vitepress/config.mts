@@ -3,10 +3,10 @@ import mathjax3 from 'markdown-it-mathjax3'
 
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
-  title: "HEC-RAS",
-  base: '/hec_ras/',
+  title: "Q GIS",
+  base: '/qgis/',
   lang: 'en-US',
-  description: "HEC-RAS",
+  description: "Q GIS",
 
 
   markdown: {
@@ -42,11 +42,11 @@ export default defineConfig({
         text: 'Basic',
         collapsed: false,
         items: [
-          { text: 'Introduction to R, RStudio', link: '/content/1_introduction' },
-          { text: 'Data Visualization', link: '/content/2_data_visualization' },
-          { text: 'Scatterplots & Regression', link: '/content/3_scatterplots_&_regression' },
-          { text: 'Simple Linear Regression', link: '/content/4_unsteady_flow' },
-          { text: 'Multiple Linear Regression', link: '/content/5_multiple_linear_regression' },
+          { text: 'Introduction to Q GIS', link: '/content/1_introduction' },
+          { text: 'Data Management and Visualization', link: '/content/2_data_visualization' },
+          { text: 'Editing and Geoprocessing', link: '/content/3_editing_&_geoprocessing' },
+          { text: 'Advanced Data Analysis', link: '/content/4_advance_analysis' },
+          { text: 'Publishing App and Print Layout', link: '/content/5_publish_app_&_print_layout' },
         ]
       }
     ],
@@ -77,7 +77,7 @@ export default defineConfig({
     outline: [2, 3], // shows h2 and h3 in TOC
 
     footer: {
-      message: 'Enhancing hydraulic analysis and flood modelling with HEC-RAS – The HEC-RAS eBook',
+      message: '',
       copyright: `Copyright © ${new Date().getFullYear()} antarikchya`,
     },
   }

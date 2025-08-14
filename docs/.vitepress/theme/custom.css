@@ -18,7 +18,7 @@
     #47caff 50%
   );
   --vp-home-hero-image-filter: blur(44px);
-  --vp-hero-image-rotation: -15deg; /* New variable for rotation */
+  --vp-hero-image-rotation: -5deg; /* New variable for rotation */
 }
 
 @media (min-width: 640px) {
